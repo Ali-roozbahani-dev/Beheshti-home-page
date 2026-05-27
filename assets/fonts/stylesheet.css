@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'IRANYekan';
+    src: url('IRANYekan.woff2') format('woff2'),
+        url('IRANYekan.woff') format('woff'),
+        url('IRANYekan.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
